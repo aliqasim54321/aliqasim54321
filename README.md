@@ -42,4 +42,4 @@ Skilled in **Python, PowerShell, Bash, and KQL** for automation, system administ
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ali%20Qasim-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aliqasim54321/)
 
-[![Email](https://img.shields.io/badge/Email-aliqasimkhudmiri17%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliqasimkhudmiri17@gmail.com)
+[![Email](https://img.shields.io/badge/Email-aliqasimkhudmiri17%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliqasimkhudmirisyed@gmail.com)
